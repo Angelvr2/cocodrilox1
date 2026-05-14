@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mi proyecto Cocodrilo con JavaScript</title>
+        <link rel="stylesheet" href="{{ url_for('static',filename='css/syle.css')}}">
+    </head> 
+    <body>
+        <div class="contenedor">
+            <h1>Bienvenido</h1>
+            <label>Ingresa tu nombre:</label>
+
+            <input type="text" id="texto_nombre">
+            <button class="boton-formulario" id="btn-aceptar" onclick="saludar()">Aceptar :D</button>
+
+        </div>
+
+        <!-- src significa source, es decir, fuente (del recurso)-->
+        <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    </body>
+    
+</html>
